@@ -1,0 +1,6 @@
+# MossAntiChatColor Yapılandırma Dosyası
+# Renk kodlarını (veya hex) kullanabilirsiniz.
+
+prefix: '&#15FF08&lSkyBlock &8▸ '
+messages:
+  no_permission: '&7Sohbette &#00D420renk kodu &7kullanmak için &#ffd500VIP &7veya üzeri bir yetkiye sahip olmalısınız!'
